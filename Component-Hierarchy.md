@@ -12,10 +12,9 @@ Component Hierarchy
 * MessageIndexContainer (reusable)
 * MessageForm 
 
-# Message Form
-* MessageForm (reusable)
-  * MessageFormContainer
-    * MessageForm
+# Message Form 
+* MessageFormContainer (reusable)
+  * MessageForm (reusable)
 
 # Messages Index
 * MessageIndexContainer (reusable)
@@ -24,10 +23,17 @@ Component Hierarchy
 
 # Direct Message
 * MessageIndex (reusable)
+* Message Form (reusable)
 
-* Navbar
-  * Channels
-  * Direct Messages
+# Teams or multi-person DM
+* MessageIndex (reusable)
+* Message Form (reusable)
+
+# Navbar
+* Channels
+* Direct Messages
+* DirectMessageForm
+
 
 
 
