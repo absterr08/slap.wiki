@@ -12,6 +12,7 @@ Component Hierarchy
 * MessageIndexContainer (reusable)
 * MessageForm 
 
+# Message Form
 * MessageForm (reusable)
   * MessageFormContainer
     * MessageForm
