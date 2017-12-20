@@ -8,6 +8,11 @@ Component Hierarchy
 * SessionFormContainer
   * SessionForm
 
+# Navbar
+* Channels
+* Direct Messages
+* DirectMessageForm
+
 # Channel Index
 * MessageIndexContainer (reusable)
 * MessageForm 
@@ -28,13 +33,6 @@ Component Hierarchy
 # Teams or multi-person DM
 * MessageIndex (reusable)
 * Message Form (reusable)
-
-# Navbar
-* Channels
-* Direct Messages
-* DirectMessageForm
-
-
 
 
 Live chat
