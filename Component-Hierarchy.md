@@ -2,23 +2,27 @@ Component Hierarchy
 # General
 * App
   * Navbar
-  * MessageIndex
+  * ChannelIndex
 
 # Session Form
 * SessionFormContainer
   * SessionForm
 
 # Channel Index
-* MessageIndex (reusable)
-  * MessageIndexItem (reusable)
-  * MessageForm (reusable) 
+* MessageIndexContainer (reusable)
+* MessageForm 
 
-* MessageForm
+* MessageForm (reusable)
   * MessageFormContainer
     * MessageForm
 
+# Messages Index
+* MessageIndexContainer (reusable)
+  * MessageIndex
+    * MessageIndexItem
+
 # Direct Message
-* MessageIndex
+* MessageIndex (reusable)
 
 * Navbar
   * Channels
