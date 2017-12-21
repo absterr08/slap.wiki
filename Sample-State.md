@@ -32,7 +32,7 @@
       }
     },
 
-    messageReactions: {
+    messageReacts: {
       1: {
         img_url: "thumbs_up",
         messageId: "20",
@@ -75,19 +75,19 @@
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
+        username: "a",
         channelIds: [1, 2, 3],
         reactedMessageIds: []
       }
       23: {
         id: 23,
-        username: "blue_parakeet",
+        username: "b",
         channelIds: [1, 2],
         reactedMessageIds: [20, 21]
       },
       25: {
         id: 25,
-        username: "blue_toucan",
+        username: "c",
         channelIds: [1, 2, 3, 4],
         reactedMessageIds: [20]
       }
@@ -98,7 +98,7 @@
   },
   session: {
     id: 57,
-    username: "blue_hawk",
+    username: "a",
     img_url: ""
   }
 }
