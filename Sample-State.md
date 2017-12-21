@@ -13,7 +13,7 @@
         id: 21,
         authorId: 23,
         channelId: 1,
-        body: "Hey guys",
+        body: "Hey everyone",
         reactionIds: [3]
       }
       22: {
@@ -27,7 +27,7 @@
         id: 22,
         authorId: 23,
         channelId: ,
-        body: "Yeah",
+        body: "sweet",
         reactionIds: []
       }
     },
@@ -98,8 +98,7 @@
   },
   session: {
     id: 57,
-    username: "a",
-    img_url: ""
+    username: "a"
   }
 }
 ```
