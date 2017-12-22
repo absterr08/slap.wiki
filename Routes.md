@@ -13,7 +13,7 @@
 
 ### Channels
 * ```GET api/channels/:id``` - show the current channel
-* ```POST api/channels``` - 
+* ```POST api/channels``` - create a channel
 
 ### Messages
 * ```GET api/messages/:channel_id``` - show all the messages for a channel
