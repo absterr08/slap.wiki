@@ -1,7 +1,7 @@
 # Slap Routes
 
 ## Frontend Routes
-* /login 
+* ```/login ```
 * /signup
 * /channels/:channelId - channel show
 * /channels/new - channel create
