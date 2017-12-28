@@ -8,10 +8,9 @@ Component Hierarchy
 * SessionFormContainer
   * SessionForm
 
-# Navbar
+# Sidebar
 * Channels
 * Direct Messages
-* DirectMessageForm
 
 # Channel Index
 * MessageIndexContainer (reusable)
