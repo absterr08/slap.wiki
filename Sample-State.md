@@ -94,7 +94,8 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    errors: []
   },
   session: {
     id: 57,
