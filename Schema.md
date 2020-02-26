@@ -12,6 +12,7 @@
 
 * ```has_many :messages```
 * ```has_many :channels```
+* ```has_many :dms```
 
 
 ## channels
@@ -21,8 +22,7 @@
 | id  | integer  | not null, primary key |
 | name  | string  | not null, unique, indexed |
 | description  | string  |  |
-| image_url  | string  | |
-| is_dm  | boolean  | not null |
+| is_private  | boolean  |  |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 
@@ -44,6 +44,29 @@
 * ```belongs_to :channel```
 
 
+## dms
+
+| Column Name   | Data Type     | Details      |
+| ------------- | ------------- | ------------ |
+| id  | integer  | not null, primary key |
+| name  | string  | not null, unique, indexed |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+
+* ```has_many :messages```
+* ```has_many :users```
+
+
+## dm_subscriptions
+
+| Column Name   | Data Type     | Details      |
+| ------------- | ------------- | ------------ |
+| id  | integer  | not null, primary key |
+| user_id  | string  | not null, indexed, foreign_key |
+| dm_id  | string  | not null, indexed, foreign_key |
+| active  | boolean  |  |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
 
 ## messages
 
@@ -51,11 +74,11 @@
 | ------------- | ------------- | ------------ |
 | id  | integer  | not null, primary key |
 | author_id  | integer  | not null, indexed, foreign_key |
-| channel_id  | integer  | not null, indexed, foreign_key |
+| messageable_id  | integer  | not null, indexed, foreign_key |
 | parent_message_id  | integer  | indexed, foreign_key |
 | body  | string  | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 
 * ```belongs_to :user```
-* ```belongs_to :channel```
+* ```belongs_to :channel or :dm```
