@@ -22,12 +22,12 @@ entities: {
     519: {id: 519, body: "howdy", author_id: 472, messageable_id: 193, messageable_type: "Channel", …}
     },
   users: {
-    407: {id: 407, username: "absterr08", img_url: "6", defaultChannel: 193}
-    408: {id: 408, username: "jRudell22", img_url: "7", defaultChannel: 193}
-    409: {id: 409, username: "d_Og55", img_url: "4", defaultChannel: 193}
-    410: {id: 410, username: "bman86", img_url: "3", defaultChannel: 193}
-    411: {id: 411, username: "sunnyBunny", img_url: "8", defaultChannel: 193}
-    412: {id: 412, username: "mauricio12", img_url: "9", defaultChannel: 193}
+    407: {id: 407, username: "absterr08", img_url: "6"}
+    408: {id: 408, username: "jRudell22", img_url: "7"}
+    409: {id: 409, username: "d_Og55", img_url: "4"}
+    410: {id: 410, username: "bman86", img_url: "3"}
+    411: {id: 411, username: "sunnyBunny", img_url: "8"}
+    412: {id: 412, username: "mauricio12", img_url: "9"}
     },
   },
 session: {
